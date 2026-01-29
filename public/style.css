@@ -1,46 +1,3 @@
-/* body {
-  font-family: Arial, sans-serif;
-  padding: 20px;
-  background: lightblue;
-}
-
-h1,
-h2 {
-  color: #333;
-}
-
-ul {
-  list-style-type: none;
-  padding: 0;
-}
-
-li {
-  background: #fff;
-  margin: 10px 0;
-  padding: 10px;
-  background: darkblue;
-  color: whitesmoke;
-}
-
-.menu {
-  background: darkblue;
-}
-body {
-  padding-top: 0;
-  margin-top: 0;
-}
-.cities {
-  display: flex;
-  flex-direction: row;
-  justify-content: right;
-  margin-right: 20px;
-  margin-top: 0;
-}
-
-.logo {
-  justify-self: left;
-} */
-
 body {
   margin: 0;
   padding: 20px;
@@ -75,12 +32,6 @@ h1 {
 .city-btn:hover {
   background: #bbdefb;
 }
-
-/* .city-btn.active {
-  background: #1976d2;
-  color: white;
-  font-weight: bold;
-} */
 
 #data-container {
   display: grid;
