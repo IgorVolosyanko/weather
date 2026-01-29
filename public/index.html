@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hourly Weather</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Hourly Weather</h1>
+    <div class="buttons">
+      <form>
+        <input type="hidden" name="city" id="cityInput" value="montreal" />
+        <button type="submit" class="city-btn">Montreal</button>
+      </form>
+      <form>
+        <input type="hidden" name="city" id="cityInput" value="toronto" />
+        <button type="submit" class="city-btn">Toronto</button>
+      </form>
+      <form>
+        <input type="hidden" name="city" id="cityInput" value="vancouver" />
+        <button type="submit" class="city-btn">Vancouver</button>
+      </form>
+    </div>
+
+    <div id="data-container">Loading...</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
